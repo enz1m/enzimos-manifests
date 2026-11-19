@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "contract_kind": "coarse-roles-not-dependency-closure",
+  "required_roles": [
+    "native-base", "native-shell-login", "native-settings-repair",
+    "linux", "linux-lts", "nvidia", "graphics-multilib",
+    "uefi-boot", "bios-boot", "independent-recovery", "flatpak-runtime",
+    "app-calendar", "app-files", "app-mail", "app-music", "app-reader",
+    "app-remote", "app-store", "app-task-manager", "app-terminal", "app-text", "app-browser"
+  ],
+  "unqualified_gates": [
+    "reviewed-source-pins-and-license-inventory",
+    "clean-arch-build-environment-and-dependency-closure",
+    "factory-trusted-secure-boot-nvidia",
+    "uefi-and-bios-packaged-boot",
+    "genuine-enzui-login-lock-and-default-apps",
+    "live-full-updates-snapshots-independent-recovery",
+    "offline-install-payload-and-native-installer",
+    "trusted-signing-authorization-and-release-handoff"
+  ],
+  "deferred_gates": ["hibernation-authenticated-resume"],
+  "artifact_versions_and_hashes": null,
+  "image_builder": null,
+  "installer_backend": null
+}

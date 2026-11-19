@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "product": "enzimos",
+  "architecture": "x86_64",
+  "release_maturity": "alpha-planned",
+  "base": "arch-writable",
+  "firmware": ["uefi", "bios"],
+  "boot": {
+    "uefi_loader": "systemd-boot", "bios_loader": "limine",
+    "kernels": ["linux", "linux-lts"], "initramfs": "mkinitcpio-systemd",
+    "secure_boot": "preserve-setting-factory-trust-required",
+    "hibernation_status": "deferred-for-now", "nvidia_required": true
+  },
+  "storage": {
+    "filesystem": "btrfs", "compression": true,
+    "encryption_default": "luks2", "encryption_opt_out": true,
+    "snapshots": "snapper", "os_rollback_reverts_home": false,
+    "home_history_default": true, "swap": "btrfs-excluded-swapfile",
+    "zram": true, "zswap": false, "recovery": "independent-on-disk"
+  },
+  "installer": {
+    "frontend": "enzui", "backend": null, "image_builder": null,
+    "media": "installer-focused", "complete_offline_payload": true,
+    "windows_resize": false, "advanced_supported_layouts_required": true
+  },
+  "updates": {
+    "native_default": "confirmed-live-full-transaction",
+    "flatpak_default": "automatic", "forced_reboot": false,
+    "automatic_metered_payloads": false
+  },
+  "defaults": {
+    "firewall": "enabled-trusted-connections-only-lan-allowance",
+    "agent": false, "phone_remote": false, "external_backups": false,
+    "backup_backend": "restic", "time": "chrony-nts-no-plain-fallback",
+    "dns": "network-vpn-with-user-override", "connectivity_checks": true,
+    "distro_telemetry": false
+  }
+}

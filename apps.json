@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "apps": [
+    {"id":"calendar","source":"calendar-app","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"files","source":"files-app","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"mail","source":"mail-app","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"music","source":"music-app","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"reader","source":"reader-app","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"remote","source":"remote-app","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"store","source":"store-app","delivery":"native","flatpak_id":null},
+    {"id":"task-manager","source":"task-manager-app","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"terminal","source":"terminal-emulator","delivery":"native","flatpak_id":null},
+    {"id":"text","source":"text-app","delivery":"project-flatpak","flatpak_id":null}
+  ],
+  "browser":{"id":"browser","delivery":"project-flatpak","flatpak_id":"org.enzim.Browser"},
+  "installation_scope":"system",
+  "preinstallation_activates_accounts_or_remote":false
+}

@@ -1,0 +1,13 @@
+/AGENTS.md
+/.local/
+/work/
+.DS_Store
+*~
+/.env
+/.env.*
+/keys/
+/secrets/
+/offline-keys/
+*.key
+*.p12
+*.pfx
