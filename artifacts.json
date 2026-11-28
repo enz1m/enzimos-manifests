@@ -5,6 +5,7 @@
     "native-base", "native-shell-login", "native-settings-repair",
     "linux", "linux-lts", "nvidia", "graphics-multilib",
     "uefi-boot", "bios-boot", "independent-recovery", "flatpak-runtime",
+    "offline-voice-typing",
     "app-calendar", "app-files", "app-mail", "app-music", "app-reader",
     "app-remote", "app-store", "app-task-manager", "app-terminal", "app-text", "app-browser"
   ],

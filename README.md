@@ -10,6 +10,9 @@ and the artifacts required for a release.
 - [`artifacts.json`](artifacts.json) lists the required payload roles and the
   checks that still need to be completed before an OS release.
 
+The offline Voice Typing role covers the dictation client, its user service,
+and the bundled English streaming recognizer and weights.
+
 The product and artifact manifests leave unqualified inputs unset. The app
 manifest leaves Flatpak IDs unset until they are verified and for apps shipped
 as native packages. Image builds take their package snapshots, source pins and
