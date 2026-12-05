@@ -8,7 +8,8 @@ and the artifacts required for a release.
 - [`apps.json`](apps.json) lists the default apps and how each is delivered.
   enzim Browser is planned for delivery through the enzimOS Flatpak repository.
 - [`artifacts.json`](artifacts.json) lists the required payload roles and the
-  checks that still need to be completed before an OS release.
+  checks that still need to be completed before an OS release. Its package
+  replacement map names the four packages introduced by the rolling migration.
 
 The offline Voice Typing role covers the dictation client, its user service,
 and the bundled English streaming recognizer and weights.

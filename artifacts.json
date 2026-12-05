@@ -20,6 +20,12 @@
     "trusted-signing-authorization-and-release-handoff"
   ],
   "deferred_gates": ["hibernation-authenticated-resume"],
+  "package_replacements": {
+    "enzimos-desktop-runtime": "enzimos-desktop-runtime-v2",
+    "enzimos-native-policy": "enzimos-native-policy-v2",
+    "enzimos-recovery-env": "enzimos-recovery-env-v2",
+    "enzimos-rust-packages": "enzimos-rust-packages-v2"
+  },
   "artifact_versions_and_hashes": null,
   "image_builder": null,
   "installer_backend": null
