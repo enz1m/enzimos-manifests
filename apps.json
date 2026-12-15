@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "apps": [
-    {"id":"calendar","source":"calendar-app","delivery":"project-flatpak","flatpak_id":null},
-    {"id":"files","source":"files-app","delivery":"project-flatpak","flatpak_id":null},
-    {"id":"mail","source":"mail-app","delivery":"project-flatpak","flatpak_id":null},
-    {"id":"music","source":"music-app","delivery":"project-flatpak","flatpak_id":null},
-    {"id":"reader","source":"reader-app","delivery":"project-flatpak","flatpak_id":null},
-    {"id":"remote","source":"remote-app","delivery":"project-flatpak","flatpak_id":null},
-    {"id":"store","source":"store-app","delivery":"native","flatpak_id":null},
-    {"id":"task-manager","source":"task-manager-app","delivery":"project-flatpak","flatpak_id":null},
-    {"id":"terminal","source":"terminal-emulator","delivery":"native","flatpak_id":null},
-    {"id":"text","source":"text-app","delivery":"project-flatpak","flatpak_id":null}
+    {"id":"calendar","source":"enzim-calendar","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"files","source":"enzim-files","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"mail","source":"enzim-mail","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"music","source":"enzim-music","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"reader","source":"enzim-reader","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"remote","source":"enzim-remote","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"store","source":"enzim-store","delivery":"native","flatpak_id":null},
+    {"id":"task-manager","source":"enzim-task-manager","delivery":"project-flatpak","flatpak_id":null},
+    {"id":"terminal","source":"enzim-terminal","delivery":"native","flatpak_id":null},
+    {"id":"text","source":"enzim-text","delivery":"project-flatpak","flatpak_id":null}
   ],
   "browser":{"id":"browser","delivery":"project-flatpak","flatpak_id":"dev.enzim.Browser"},
   "installation_scope":"system",
