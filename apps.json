@@ -12,7 +12,7 @@
     {"id":"terminal","source":"terminal-emulator","delivery":"native","flatpak_id":null},
     {"id":"text","source":"text-app","delivery":"project-flatpak","flatpak_id":null}
   ],
-  "browser":{"id":"browser","delivery":"project-flatpak","flatpak_id":"org.enzim.Browser"},
+  "browser":{"id":"browser","delivery":"project-flatpak","flatpak_id":"dev.enzim.Browser"},
   "installation_scope":"system",
   "preinstallation_activates_accounts_or_remote":false
 }
