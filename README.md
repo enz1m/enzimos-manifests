@@ -32,6 +32,10 @@ The first command checks the manifests against the expected schema and
 distribution policy. The second shows the required artifacts and the remaining
 release checks.
 
+## Community
+
+Questions, ideas or something to show? Join the [enzimOS forum](https://forum.enzim.dev).
+
 ## License
 
 [MIT](LICENSE)
